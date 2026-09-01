@@ -87,5 +87,14 @@ Pros
 *Balance of efficiency and redundancy 
 
 
+Things to consider:
 
+How do you deploy workstations and switches in Packet Tracer?
+In the bottom-left corner of Packet Tracer, there are various icons. When hovering, if you select "End Devices," you can find PCs to deploy. Switches can be found in Network Devices. 
+
+How do we connect these devices with cables?
+If you select connections in the bottom-left corner, a bar will appear with different connection options. Click the desired one, then click the first device and select the port. Then connect the wire to the destination device.
+
+How do you access the command-line terminal on a Packet Tracer PC?
+If you click a device, then switch to the desktop tab, you can run the terminal program.
 
