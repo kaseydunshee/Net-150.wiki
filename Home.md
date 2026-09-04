@@ -2,6 +2,13 @@ Welcome to the Net-150 wiki!
 
 Written by Kasey Dunshee
 
+##Remember, for each lab, your tech journal should include:
+
+#A brief (one-sentence) summary describing what you did in the lab.
+#Any commands or instructions that you found useful and will need to use again in the future.
+#Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+#Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+
 Week: 0
 Packets - Like mailing letters. Packets need addressing to be sent from the sender to the receiver and back.
 
@@ -39,7 +46,7 @@ Area networks are distinguished from one another by their area coverage.
 * MAN - Metropolitan Area Network
 > An entire city or department.
 * PAN - Personal Area Network
->for one person to use and connect their devices.
+> For one person to use and connect their devices.
 
 
 Ethernet: Wired internet is physically connected
@@ -64,7 +71,7 @@ Cons
 *Many Systems Are Often Idle 
 *Can Be Inefficient on "Bursty" Nets
 
-Mesh Topology - All devices are connected to each other
+Mesh Topology - All devices are connected
 Pros
 *Highly Redundant Paths
 *Fault Tolerant
@@ -75,12 +82,12 @@ Cons
 
 Star Topology - All devices are connected to one device
 Pros
-*cable break only affects one node
+* Cable break only affects one node
 *Nodes don't share a cable to the central device
 
 Cons
 *If the switch/router goes down, then the entire system goes down.
-*still uses lots of cabling
+* Still uses lots of cabling
 
 Star Mesh Hybrid Topology - Most common Topology
 Pros
@@ -93,8 +100,36 @@ How do you deploy workstations and switches in Packet Tracer?
 In the bottom-left corner of Packet Tracer, there are various icons. When hovering, if you select "End Devices," you can find PCs to deploy. Switches can be found in Network Devices. 
 
 How do we connect these devices with cables?
-If you select connections in the bottom-left corner, a bar will appear with different connection options. Click the desired one, then click the first device and select the port. Then connect the wire to the destination device.
+If you select Connections in the bottom-left corner, a bar will appear with different connection options. Click the desired one, then click the first device and select the port. Then connect the wire to the destination device.
 
 How do you access the command-line terminal on a Packet Tracer PC?
-If you click a device, then switch to the desktop tab, you can run the terminal program.
+If you click a device, then switch to the Desktop tab, you can run the terminal program. 
 
+9/4/2026 
+The MAC address is embedded in a NIC card, or Network Interface Card. A MAC address is 6 bytes or 12 hexadecimal digits.
+Hexadecimal is base 16, meaning that there are 16 digits in hex or decimal. 
+This is an image of a hexadecimal chart: [Chart](https://mathmonks.com/number-system/binary-to-hexadecimal)
+MAC addresses provide Layer 2 addressing. 
+As users, we want to use addresses that are assigned logically, not physically, like at a factory.
+3 components to a computer network address:
+1. network ID
+2. Host ID
+3 MAC Adress
+IP address
+32-bit number as four 8-bit numbers
+Contains network ID and host ID
+Subnet masks define how many bits are in the IDs
+/16 subnet mask is 255.255.0.0
+/24 subnet mask is 255.255.255.0
+
+What is a MAC address, and what are its components?
+MAC addresses are physical address to identify a device, and they contain hexadecimal notations.
+
+How to get a MAC address?
+MAC addresses are listed in the packet, so you will have to click on it for information. Information is listed in the GUI in the bottom left.
+
+What is Wireshark, and how to use it? 
+Wireshark is a packet-capturing software to help with network tracking. In this specific lab, we used it to capture packets from IP addresses we pinged to read data and learn how it works.
+
+How to find a protocol in Wireshark.
+Wireshark lists all protocols with the packet its asociated with in the main terminal.
