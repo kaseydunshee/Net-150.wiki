@@ -123,13 +123,56 @@ Subnet masks define how many bits are in the IDs
 /24 subnet mask is 255.255.255.0
 
 What is a MAC address, and what are its components?
-MAC addresses are physical address to identify a device, and they contain hexadecimal notations.
+MAC addresses are physical address to identify a device, and they contain hexadecimal notation.
 
 How to get a MAC address?
-MAC addresses are listed in the packet, so you will have to click on it for information. Information is listed in the GUI in the bottom left.
+MAC addresses are listed in the packet, so you have to click on them for details. Information is listed in the GUI in the bottom left.
 
 What is Wireshark, and how to use it? 
-Wireshark is a packet-capturing software to help with network tracking. In this specific lab, we used it to capture packets from IP addresses we pinged to read data and learn how it works.
+Wireshark is packet-capturing software that helps with network tracking. In this specific lab, we used it to capture packets from IP addresses we pinged to read data and learn how it works.
 
 How to find a protocol in Wireshark.
 Wireshark lists all protocols with the packet its asociated with in the main terminal.
+
+9/8/2026
+* LAN - Local Area Network
+Connects NIC to NIC, on a Layer 2 broadcast
+
+LAN-Hubs - a star topology to connect all devices.
+Hubs are dumb Layer 1 devices and do not inspect packet addresses; they just send packets to everything
+
+LAN devices-switches
+
+Most modern LANs use a "switched star" topology. Switches actually look at the packets and will send them to the corresponding address or port number.
+
+Switches store MAC addresses and port information in a table.
+
+
+Hubs: 
+* Layer 1 device
+* Only takes in and sends data to all devices
+Switch:
+* Layer 2 device
+* MAC table -examines Ethernet frames
+
+Address Resolution Protocol (ARP)
+
+ARP cache is used to store MAC addresses of recently resolved IP addresses.
+
+MAC addresses and Default Gateway 
+
+
+Tech Journal Lab 3.1 ARP Observation 9/8/2026
+
+The default gateway is 10.0.17.2 - I used Ip route show for this
+My address: 10.0.17.7
+
+A brief (one sentence) summary describing what you did in the lab.
+
+Any commands or instructions that you found useful and will need to use again in the future.
+
+Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+
+Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+
+
