@@ -170,9 +170,12 @@ My address: 10.0.17.7
 A brief (one sentence) summary describing what you did in the lab.
 
 Any commands or instructions that you found useful and will need to use again in the future.
+IP route show - this shows your own IP address
+sudo ip -s -s neigh flush all - to clear ARP requests
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+You cannot get Google's MAC address using ARP. This is because ARP is used for your LAN only. Any outside ping uses ICMP, which uses an IP address.
 
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+ARP is specifically used on LAN connections, whereas IMCP is used to connect to the wider WAN.
 
 
