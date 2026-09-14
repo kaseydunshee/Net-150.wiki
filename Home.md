@@ -176,6 +176,17 @@ sudo ip -s -s neigh flush all - to clear ARP requests
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 You cannot get Google's MAC address using ARP. This is because ARP is used for your LAN only. Any outside ping uses ICMP, which uses an IP address.
 
-ARP is specifically used on LAN connections, whereas IMCP is used to connect to the wider WAN.
+ARP is specifically used on LAN connections, whereas ICMP is used to connect to the wider WAN.
 
+9/13/2026
+Lab 3-2 - Exploring Broadcast Domains
+
+IPCONFIG - the Windows version of obtaining the IP address
+getmac -v - to get the MAC address on Windows
+
+Make sure you understand ARP
+ARP is used to retrieve a MAC address on the same LAN. opposed to IMCP which retrieves a devices location over a much larger network using IPV4 address.
+
+Make sure you know how to capture a packet and how to look through network traffic. 
+Using Wireshark, if you click the blue fin in the upper left corner, it will start capturing packet data. To stop the capture, click the red square.
 
