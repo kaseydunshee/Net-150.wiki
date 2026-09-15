@@ -9,7 +9,7 @@ Written by Kasey Dunshee
 #Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 #Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
 
-Week: 0
+***
 Packets - Like mailing letters. Packets need addressing to be sent from the sender to the receiver and back.
 
 Addressing: To send data across the internet, any computer needs both a physical and a logical address. The logical address is where the device is on the internet. The physical address is where the device is physically located and is specific to each device.
@@ -32,8 +32,8 @@ HTTPS - Hypertext Transfer Protocol Secure - 443
 
 MAC address - Media Access Control - the physical address that controls where things go and where things come in.
 
-Week: 1
 
+***
 9/1/2026 Topologies:
 Types of Networks
 
@@ -104,7 +104,7 @@ If you select Connections in the bottom-left corner, a bar will appear with diff
 
 How do you access the command-line terminal on a Packet Tracer PC?
 If you click a device, then switch to the Desktop tab, you can run the terminal program. 
-
+***
 9/4/2026 
 The MAC address is embedded in a NIC card, or Network Interface Card. A MAC address is 6 bytes or 12 hexadecimal digits.
 Hexadecimal is base 16, meaning that there are 16 digits in hex or decimal. 
@@ -133,7 +133,7 @@ Wireshark is packet-capturing software that helps with network tracking. In this
 
 How to find a protocol in Wireshark.
 Wireshark lists all protocols with the packet its asociated with in the main terminal.
-
+***
 9/8/2026
 * LAN - Local Area Network
 Connects NIC to NIC, on a Layer 2 broadcast
@@ -177,7 +177,7 @@ Any problems you ran into during the lab, and what troubleshooting steps you too
 You cannot get Google's MAC address using ARP. This is because ARP is used for your LAN only. Any outside ping uses ICMP, which uses an IP address.
 
 ARP is specifically used on LAN connections, whereas ICMP is used to connect to the wider WAN.
-
+***
 9/13/2026
 Lab 3-2 - Exploring Broadcast Domains
 
@@ -185,8 +185,18 @@ IPCONFIG - the Windows version of obtaining the IP address
 getmac -v - to get the MAC address on Windows
 
 Make sure you understand ARP
-ARP is used to retrieve a MAC address on the same LAN. opposed to IMCP which retrieves a devices location over a much larger network using IPV4 address.
+ARP is used to retrieve a MAC address on the same LAN. opposed to ICMP, which retrieves a device's location over a much larger network using an IPv4 address.
 
 Make sure you know how to capture a packet and how to look through network traffic. 
 Using Wireshark, if you click the blue fin in the upper left corner, it will start capturing packet data. To stop the capture, click the red square.
+***
+9/15/2026 
 
+Subnetting - subdividing the network for security or organizational purposes.
+
+Computers read IP addresses as ones and zeros. 
+People read IP addresses as 4 octets.
+
+***
+
+***
