@@ -197,6 +197,25 @@ Subnetting - subdividing the network for security or organizational purposes.
 Computers read IP addresses as ones and zeros. 
 People read IP addresses as 4 octets.
 
+An IP is broken into the network ID and the host ID by the subnet mask. 
+Initially, IP addresses were split up into ranges called “classes”.
+• Class A = 1.0.0.0 – 127.255.255.255 (SNM = /8)
+o Typically for ISPs and large corporations
+• Class B = 128.0.0.0 – 191.255.255.255 (SNM = /16
+o Typically for universities and medium-sized businesses
+• Class C = 192.0.0.0 – 223.255.255.255 (SNM = /24)
+o Typically for small businesses and home networks
+• Class D and E do exist but are not applicable here.
+o Multicasting (i.e., streaming and stock market data) and research
+
+Private Ranges not routable on the Internet
+• A = 10.0.0.0/8
+• B = 172.16.0.0/12
+• C = 192.168.0.0/24
+Reserved Ranges
+• A = 127.0.0.0/8 Loopback
+• B = 169.254.0.0/16 Link-Local Host Only
+
 ***
 
 ***
