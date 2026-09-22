@@ -213,9 +213,29 @@ Private Ranges not routable on the Internet
 • B = 172.16.0.0/12
 • C = 192.168.0.0/24
 Reserved Ranges
-• A = 127.0.0.0/8 Loopback
+• A = 127.0.0.0/8 Loop back
 • B = 169.254.0.0/16 Link-Local Host Only
 
+ ##Lab 4.1
+ This lab was pretty easy and mainly was just using ipconfig to find my adress than converting to binary. 
+
 ***
+9/22/2026 more subnetting.
+Routing tables - keep track of IP addresses so the router can send packets across the internet.
+
+Cisco IOS - many Cisco devices have GUIs, though network admin typically use CLI.
+
+Cisco config - CIOS can be configured by essentially one big text file.
+Entering a command will either rewrite, delete, or add a new config.
+
+CIOS Command Modes - this will configure the level of command or how much is being changed.
+
+ Up arrow - displays last used commands
+
+ ? - options for a command
+
+ TAB - auto-complete command
+
+To delete configurations, you can add "no" to a command.
 
 ***
