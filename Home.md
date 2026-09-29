@@ -2,11 +2,11 @@ Welcome to the Net-150 wiki!
 
 Written by Kasey Dunshee
 
-##Remember, for each lab, your tech journal should include:
+## Remember, for each lab, your tech journal should include:
 
 #A brief (one-sentence) summary describing what you did in the lab.
 #Any commands or instructions that you found useful and will need to use again in the future.
-#Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+#Any problems you ran into during the lab and what troubleshooting steps you took to fix them.
 #Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
 
 ***
@@ -49,7 +49,7 @@ Area networks are distinguished from one another by their area coverage.
 > For one person to use and connect their devices.
 
 
-Ethernet: Wired internet is physically connected
+Ethernet: Wired internet that is physically connected
 
 Wi-Fi: Internet that uses radio waves to transmit data. Wi-Fi stands for wireless fidelity.
 
@@ -103,11 +103,11 @@ How do we connect these devices with cables?
 If you select Connections in the bottom-left corner, a bar will appear with different connection options. Click the desired one, then click the first device and select the port. Then connect the wire to the destination device.
 
 How do you access the command-line terminal on a Packet Tracer PC?
-If you click a device, then switch to the Desktop tab, you can run the terminal program. 
+If you click a device and then switch to the Desktop tab, you can run the terminal program. 
 ***
 9/4/2026 
 The MAC address is embedded in a NIC card, or Network Interface Card. A MAC address is 6 bytes or 12 hexadecimal digits.
-Hexadecimal is base 16, meaning that there are 16 digits in hex or decimal. 
+Hexadecimal is base 16, meaning that there are 16 digits in hex. 
 This is an image of a hexadecimal chart: [Chart](https://mathmonks.com/number-system/binary-to-hexadecimal)
 MAC addresses provide Layer 2 addressing. 
 As users, we want to use addresses that are assigned logically, not physically, like at a factory.
@@ -132,14 +132,14 @@ What is Wireshark, and how to use it?
 Wireshark is packet-capturing software that helps with network tracking. In this specific lab, we used it to capture packets from IP addresses we pinged to read data and learn how it works.
 
 How to find a protocol in Wireshark.
-Wireshark lists all protocols with the packet its asociated with in the main terminal.
+Wireshark lists all protocols with the packet it's associated with in the main terminal.
 ***
 9/8/2026
 * LAN - Local Area Network
 Connects NIC to NIC, on a Layer 2 broadcast
 
 LAN-Hubs - a star topology to connect all devices.
-Hubs are dumb Layer 1 devices and do not inspect packet addresses; they just send packets to everything
+Hubs are dumb Layer 1 devices and do not inspect packet addresses; they just send packets to everything.
 
 LAN devices-switches
 
@@ -171,7 +171,7 @@ A brief (one sentence) summary describing what you did in the lab.
 
 Any commands or instructions that you found useful and will need to use again in the future.
 IP route show - this shows your own IP address
-sudo ip -s -s neigh flush all - to clear ARP requests
+sudo ip -s -s neigh flush all - to clear ARP requests.s
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 You cannot get Google's MAC address using ARP. This is because ARP is used for your LAN only. Any outside ping uses ICMP, which uses an IP address.
@@ -184,8 +184,8 @@ Lab 3-2 - Exploring Broadcast Domains
 IPCONFIG - the Windows version of obtaining the IP address
 getmac -v - to get the MAC address on Windows
 
-Make sure you understand ARP
-ARP is used to retrieve a MAC address on the same LAN. opposed to ICMP, which retrieves a device's location over a much larger network using an IPv4 address.
+Make sure you understand A.RP.
+ARP is used to retrieve a MAC address on the same LAN, unlike ICMP, which retrieves a device's location over a much larger network using an IPv4 address.
 
 Make sure you know how to capture a packet and how to look through network traffic. 
 Using Wireshark, if you click the blue fin in the upper left corner, it will start capturing packet data. To stop the capture, click the red square.
@@ -208,7 +208,7 @@ o Typically for small businesses and home networks
 • Class D and E do exist but are not applicable here.
 o Multicasting (i.e., streaming and stock market data) and research
 
-Private Ranges not routable on the Internet
+Private ranges are not routable on the Internet
 • A = 10.0.0.0/8
 • B = 172.16.0.0/12
 • C = 192.168.0.0/24
@@ -217,20 +217,20 @@ Reserved Ranges
 • B = 169.254.0.0/16 Link-Local Host Only
 
  ##Lab 4.1
- This lab was pretty easy and mainly was just using ipconfig to find my adress than converting to binary. 
+ This lab was pretty easy and mainly was just using ipconfig to find my address, then converting to binary. 
 
 ***
 9/22/2026 more subnetting.
 Routing tables - keep track of IP addresses so the router can send packets across the internet.
 
-Cisco IOS - many Cisco devices have GUIs, though network admin typically use CLI.
+Cisco IOS - many Cisco devices have GUIs, though network admins typically use CLI.
 
-Cisco config - CIOS can be configured by essentially one big text file.
+Cisco config: Cisco IOS can be configured by essentially one big text file.
 Entering a command will either rewrite, delete, or add a new config.
 
 CIOS Command Modes - this will configure the level of command or how much is being changed.
 
- Up arrow - displays last used commands
+ Up arrow - displays last used commands.
 
  ? - options for a command
 
@@ -239,3 +239,11 @@ CIOS Command Modes - this will configure the level of command or how much is bei
 To delete configurations, you can add "no" to a command.
 
 ***
+
+##9/29/2026
+CIDR slash - how many bits in the IP address are used for the subnet mask and are used for the network ID, not the host ID.
+Champlain College uses 216.93.144.0/20
+Although subnets like skiff and Joyce uses 192.168.0.0/24
+NAT or Network Address Translation is used to map private to public IPs efficiently. 
+Subnet Design Example
+usable private address space 172.16.0.193 - 172.16.
