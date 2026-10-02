@@ -243,7 +243,31 @@ To delete configurations, you can add "no" to a command.
 ##9/29/2026
 CIDR slash - how many bits in the IP address are used for the subnet mask and are used for the network ID, not the host ID.
 Champlain College uses 216.93.144.0/20
-Although subnets like skiff and Joyce uses 192.168.0.0/24
-NAT or Network Address Translation is used to map private to public IPs efficiently. 
+Although subnets like Skiff and Joyce use 192.168.0.0/24
+NAT, or Network Address Translation, is used to map private to public IPs efficiently. 
 Subnet Design Example
-usable private address space 172.16.0.193 - 172.16.
+Usable private address space 
+
+
+# 10/2/2026    Lab6.1 and 6.2
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2fd3192f-7fff-339b-1ce4-434f97ad7ac1"><div dir="ltr" style="margin-left:-34.5pt;" align="left">
+Name | # Of Hosts | CIDR | Increment | Network Address | First Usable Host Address | Last Usable Host Address | Broadcast Address
+-- | -- | -- | -- | -- | -- | -- | --
+Sales | 1200 | /21 | x.x.8.0 | 172.16.0.0 | 172.16.0.1 | 172.16.7.254 | 172.16.7.255
+Manufacturing | 612 | /22 | 4.0 | 172.16.8.0 | 172.16.8.1 | 172.16.11.254 | 172.16.11.255
+Engineering | 31 | /26 | .64 | 172.16.12.0 | 172.16.12.1 | 172.16.12.63 | 172.16.12.64
+Accounting | 24 | /27 | .32 | 172.16.12.64 | 172.16.12.65 | 172.16.12.94 | 172.16.12.95
+HR | 10 | /28 | .16 | 172.16.12.96 | 172.16.12.97 | 172.16.12.110 | 172.16.12.111
+Router | 2 | /30 | .4 | 172.16.12.112 | 172.16.12.113 | 172.16.12.114 | 172.16.12.115
+
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Lab 6.1 Table</span></p><br /></b><!--EndFragment-->
+</body>
+</html
+
+This chart helped me visualize how to make network addresses using VLSM.        
+
+
+Toggling the PDU chart helps me look at all the different PDUs being sent. 
