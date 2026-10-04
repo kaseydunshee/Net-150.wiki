@@ -268,6 +268,6 @@ Router | 2 | /30 | .4 | 172.16.12.112 | 172.16.12.113 | 172.16.12.114 | 172.16.1
 </html
 
 This chart helped me visualize how to make network addresses using VLSM.        
-
+Note: make sure you're reading the table correctly; I accidentally messed up all the IP addresses and had to restart.
 
 Toggling the PDU chart helps me look at all the different PDUs being sent. 
