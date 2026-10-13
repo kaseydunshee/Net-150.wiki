@@ -271,3 +271,5 @@ This chart helped me visualize how to make network addresses using VLSM.
 Note: make sure you're reading the table correctly; I accidentally messed up all the IP addresses and had to restart.
 
 Toggling the PDU chart helps me look at all the different PDUs being sent. 
+
+
