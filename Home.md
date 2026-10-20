@@ -272,4 +272,38 @@ Note: make sure you're reading the table correctly; I accidentally messed up all
 
 Toggling the PDU chart helps me look at all the different PDUs being sent. 
 
+10/20/2026
 
+Routing tables: 
+
+RIP - Routing Information Protocol - Routers will list the networks they are connected to.
+
+Routing protocols 
+
+IGP (Interior Gateway Protocol) -is used to refer to the process running on routers inside an organization's network
+>OSPF
+>RIP
+>ISIS
+
+EGP (Exterior Gateway Protocol) -is used to convey information between organizations.
+>BGP
+
+On Cisco Routers, configuring RIPv2 is pretty simple:
+1. Enable RIP by using the router rip global config command
+o R1(config)# router rip
+2. Instruct the router to use RIPv2 with the version 2 command
+o R1(config-router)# version 2
+3. Tell RIP which connected networks to advertise by using one
+or more network commands.
+o R1(router-config)#network 192.168.3.0
+o R1(router-config)#network 192.168.1.0
+
+Lab 9-1 Packet Tracer - RIP Lab
+To get to router config mode, use the "enable" command followed by the "config t" command.
+
+
+Add an entry for configuring RIPv2 on Cisco
+after enabling config terminal, to add networks, use the network x.x.x.x command for all networks connected to the router.
+
+Include any troubleshooting steps you had to take
+Mainly I just had to keep using the time skip to keep fast forwarding.
