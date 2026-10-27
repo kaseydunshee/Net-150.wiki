@@ -307,3 +307,12 @@ after enabling config terminal, to add networks, use the network x.x.x.x command
 
 Include any troubleshooting steps you had to take
 Mainly I just had to keep using the time skip to keep fast forwarding.
+
+
+Lab 10-1 Simple Routing
+How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+Using the different ports to set up network traffic by assigning each a different IP.
+How do you enter simulation mode in Packet Tracer?
+in the bottom right, just click.
+How do you set which types of packets you want to see in Simulation Mode?
+Click on Edit Filters and click on the type of packet you are trying to see.
