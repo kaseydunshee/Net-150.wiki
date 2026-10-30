@@ -316,3 +316,27 @@ How do you enter simulation mode in Packet Tracer?
 in the bottom right, just click.
 How do you set which types of packets you want to see in Simulation Mode?
 Click on Edit Filters and click on the type of packet you are trying to see.
+
+
+10-2 
+
+10-3
+Easy lab: setting up a server to look at HTTP.
+Ensure to save VRAM. 
+
+10-4
+What reasons would organizations have for using a sniffer on their network? 
+A sniffer can ensure data is sent correctly and provide an in-depth view of packets as they travel the network. A sniffer could also be used to see what data is going in and out of a network.
+
+To exclude one IP address, we run the command: ip dhcp excluded-address [ip address]
+To exclude a range of IP addresses, we use the command: ip dhcp excluded-address [ip address start] [ip address end]
+
+
+ ip dhcp pool [pool name] : is used to define the pool being used 
+
+
+Used after defining the pool: 
+network [network address] [subnet mask] : will define the network being used
+ default-router [ip address]
+
+show ip dhcp pool : to see the setup pool
