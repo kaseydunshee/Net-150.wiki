@@ -332,11 +332,25 @@ To exclude one IP address, we run the command: ip dhcp excluded-address [ip addr
 To exclude a range of IP addresses, we use the command: ip dhcp excluded-address [ip address start] [ip address end]
 
 
- ip dhcp pool [pool name] : is used to define the pool being used 
+ ip dhcp pool [pool name] is used to define the pool being used 
 
 
 Used after defining the pool: 
-network [network address] [subnet mask] : will define the network being used
+network [network address] [subnet mask]: will define the network being used
  default-router [ip address]
 
-show ip dhcp pool : to see the setup pool
+show ip dhcp pool: to see the setup pool
+
+Kahoot 11/6/2026
+Next-hop address has to be a router address.
+Interface number is not a metric in routing tables
+Trunk ports are used to connect VLANs
+VLANs improve network performance and are helpful for organizations.
+OSPF = 
+
+11-1 & Homework quiz:
+Entry for creating VLANs on a switch
+
+Entry for configuring an interface as an Access port
+
+Entry for configuring an interface as a Trunk port
