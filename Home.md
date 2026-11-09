@@ -354,3 +354,5 @@ Entry for creating VLANs on a switch
 Entry for configuring an interface as an Access port
 
 Entry for configuring an interface as a Trunk port
+VLAN lab:
+Trunk ports are to connect routers, and Access ports connect to the actual computer to configure the VLAN.
