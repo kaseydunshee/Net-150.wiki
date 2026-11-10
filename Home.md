@@ -355,4 +355,52 @@ Entry for configuring an interface as an Access port
 
 Entry for configuring an interface as a Trunk port
 VLAN lab:
-Trunk ports are to connect routers, and Access ports connect to the actual computer to configure the VLAN.
+Trunk ports are used to connect routers, and Access ports connect to the actual computer to configure the VLAN.
+
+11/10/2026
+Lab 12-1
+Wireless Networking: 
+LANs are either connected by twisted pairs or Ethernet, or wirelessly using 802.11 standards. 
+Benefits of wireless networks
+* increased mobility
+* Lower cost
+* Installation speed
+* scalability
+<html>
+<body>
+<!--StartFragment-->
+Wi-Fi Generation | IEEE Standard | Release Year | Frequency Bands | Max Theoretical Data Rate | Channel Widths | MIMO Technology
+-- | -- | -- | -- | -- | -- | --
+— | 802.11 | 1997 | 2.4 GHz | 2 Mbps | 20 MHz | No
+Wi-Fi 2| 802.11a | 1999 | 5 GHz | 54 Mbps | 20 MHz | No
+Wi-Fi 1 | 802.11b | 1999 | 2.4 GHz | 11 Mbps | 20 MHz | No
+Wi-Fi 3 | 802.11g | 2003 | 2.4 GHz | 54 Mbps | 20 MHz | No
+Wi-Fi 4 | 802.11n | 2009 | 2.4 GHz, 5 GHz | 600 Mbps | 20, 40 MHz | Single User (SU-MIMO)
+Wi-Fi 5 | 802.11ac | 2013 | 5 GHz | 3.5 – 6.9 Gbps | 20, 40, 80, 160 MHz | Multi User (MU-MIMO)
+Wi-Fi 6 / 6E | 802.11ax | 2019 / 2021 | 2.4 GHz, 5 GHz, (6 GHz for 6E) | Up to 9.6 Gbps | 20, 40, 80, 160 MHz | Multi User (MU-MIMO)
+Wi-Fi 7 | 802.11be | 2024 | 2.4 GHz, 5 GHz, 6 GHz | Up to 46 Gbps | 20, 40, 80, 160, 320 MHz | Multi User (MU-MIMO)
+
+<!--EndFragment-->
+</body>
+</html>
+
+Wireless protocols will
+Authenticate
+Associate
+Deliver
+Provide Privacy
+
+The wireless network is connected to an Access point that connects the wireless LAN to the Wired LAN
+
+SSID is the Service Set Identifier, or the name of the wireless network.
+As more SSIDs are added, the available bandwidth becomes more crowded.                      
+Wi-FI channels operate primarily at the 2.4 GHz frequency.
+
+There are 11 channels, each 20MHz wide, and a total bandwidth of 100MHz is available.
+The math does not add up, so channels overlap!
+
+A Wi-Fi site survey helps visualize where the signal is the strongest and where it is not. 
+WPA2 (Wi-Fi Protected Access) - provides authentication and encryption. 
+Authentication is provided through a Pre-shared key and/or enterprise login.
+
+
