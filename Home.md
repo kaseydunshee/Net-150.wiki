@@ -403,4 +403,62 @@ A Wi-Fi site survey helps visualize where the signal is the strongest and where 
 WPA2 (Wi-Fi Protected Access) - provides authentication and encryption. 
 Authentication is provided through a Pre-shared key and/or enterprise login.
 
+11/17/26
+Cyber attack
+Step 1: Reconnaissance
+Step 2: Probe
+Step 3: Exploit
 
+ICANN (Internet Corporation for Assigned Names and Numbers)
+
+IANA (Internet Assigned Numbers Authority)
+
+Network-Based Defense:
+access control
+* Passwords
+* Type of network
+
+NAT (Network Address Translation) - Using private addresses, a router translates the address into one public-facing address.
+
+Firewalls - traffic that goes in and out of a network that is blocked or allowed by a rule set.
+Firewalls use both layers 3 and 4 (IP addresses and ports)
+There are layer 7 firewalls that can block applications.
+
+Intrusion Prevention and Detection
+
+IDS (Intrusion Detection Systems) monitor network traffic and wait for a human to review alerts
+IPS (Intrusion Prevention Systems) inspects packets and blocks a malicious connection
+
+Signature-based IPS - Any common malicious packets are blocked
+Reputation-based IPS - maintains a list of "bad" IP addresses
+Anomaly-based IPS - can monitor the flow of the network that seems abnormal, like the size of packets or weird frequent connections.
+
+VPN (Virtual Private Network) encrypts remote access and prevents network sniffing.
+Troubleshooting is methdology behind finding a problem.
+Gathering information
+Analyse information
+Eliminating Possible causes
+Formulating a hypothesis
+Testing the hypothesis
+Solving the problem
+
+
+## Problem solving methods:
+Top-down approach - The goal of the top-down approach is to find the highest OSI layer
+that is still working.
+
+Bottom-down approach - Going from layer one to the highest layer
+
+Divide and conquer -On larger or more complex systems, it can be helpful to try and
+isolate generally where the problem is – and then use another
+approach
+• Can the Web Server ping the router?
+o Yes, the problem is likely on the client side
+• Can the client ping the router?
+o Yes, the problem is server-side
+
+Follow the path - A variation of divide-and-conquer, tests each hop along the way.
+
+Spot the difference - what effects are present now, or what isn't present now
+
+Move the problem approach - swapping out components could narrow down the problem.
