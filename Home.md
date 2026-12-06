@@ -480,17 +480,17 @@ Move the problem approach - swapping out components could narrow down the proble
 ***
 OSI Model - Layers 1-4 - Devices - OSI layer, function, configurations needed, etc. - Hub - Switch - Multilayer Switch - Router
 ***
-Application - The GUI for end users
-Presentation - Encoding and encrypting.
-Session - Establishing a session between devices.
-Transport - Port numbers indicate to the receiver which application the data is for.
-Network: IP addressing for the sender and receiver.
+• Application - The GUI for end users
+• Presentation - Encoding and encrypting.
+• Session - Establishing a session between devices.
+• Transport - Port numbers indicate to the receiver which application the data is for.
+• Network: IP addressing for the sender and receiver.
 * Router
 * Multi-layer switch
-Data Link - Packets going into the media.
+• Data Link - Packets going into the media.
 * Switch
 * Multi-layer switch
-Physical - Electrical signals on/off
+• Physical - Electrical signals on/off
 * Hub
 
 Addresses/configuration
