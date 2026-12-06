@@ -462,3 +462,208 @@ Follow the path - A variation of divide-and-conquer, tests each hop along the wa
 Spot the difference - what effects are present now, or what isn't present now
 
 Move the problem approach - swapping out components could narrow down the problem.
+
+
+
+
+
+
+***
+
+
+
+
+
+
+## FINAL Tech journal entry
+# Final review notes
+***
+OSI Model - Layers 1-4 - Devices - OSI layer, function, configurations needed, etc. - Hub - Switch - Multilayer Switch - Router
+***
+Application - The GUI for end users
+Presentation - Encoding and encrypting.
+Session - Establishing a session between devices.
+Transport - Port numbers indicate to the receiver which application the data is for.
+Network: IP addressing for the sender and receiver.
+* Router
+* Multi-layer switch
+Data Link - Packets going into the media.
+* Switch
+* Multi-layer switch
+Physical - Electrical signals on/off
+* Hub
+
+Addresses/configuration
+What does a MAC address look like
+Identify vendor/manufacturer/OUI and UID of MAC address
+What does an IPv4 address look like
+How do you define the network ID and host ID of an IP address
+Reserved/private IP address ranges
+***
+* MAC Address Format: 48-bit (6-byte) physical hardware address shown as 12 hex digits (0–9, A–F), usually split into six pairs separated by colons (00:1A:2B:3C:4D:5E), hyphens (00-1A-2B-3C-4D-5E), or Cisco dots (001a.2b3c.4d5e). Broadcast is FF:FF:FF:FF:FF:FF
+
+* OUI vs. UID: The OUI (Organizationally Unique Identifier) is the first 24 bits (first 3 bytes / 6 hex chars) assigned by IEEE to identify the vendor (e.g., Cisco, Intel, Apple). The UID (Unique Identifier / NIC-specific part) is the last 24 bits (last 3 bytes / 6 hex chars) assigned by the vendor to that specific interface
+
+* IPv4 Address Format: 32-bit logical address written in dotted-decimal notation as four 8-bit octets (0–255 each), such as 192.168.10.25
+
+* Network ID & Host ID: The subnet mask (1s = network bits, 0s = host bits) splits an IPv4 address. Bitwise ANDing the IP and subnet mask gives the Network ID (all host bits 0). Setting all host bits to 1 gives the broadcast address; everything in between is usable Host IDs
+
+Reserved / Private IPv4 Ranges (RFC 1918):
+• 10.0.0.0 – 10.255.255.255 (/8)
+• 172.16.0.0 – 172.31.255.255 (/12)
+• 192.168.0.0 – 192.168.255.255 (/16)
+• Other common reserved blocks: 127.0.0.0/8 (loopback), 169.254.0.0/16 (APIPA / link-local)
+
+***
+Subnet mask allocation for hosts/VLSM
+Note: try to find a better VLSM table and add it to your Tech Journal
+Wildcard mask
+***
+<html>
+<body>
+<!--StartFragment-->
+CIDR | Subnet Mask | Total IPs | Usable Hosts (\(2^h - 2\)) | Wildcard Mask | Common Use Case
+-- | -- | -- | -- | -- | --
+/24 | 255.255.255.0 | 256 | 254 | 0.0.0.255 | Standard LAN / VLAN
+/25 | 255.255.255.128 | 128 | 126 | 0.0.0.127 | Half /24 segment
+/26 | 255.255.255.192 | 64 | 62 | 0.0.0.63 | Medium department / subnet
+/27 | 255.255.255.224 | 32 | 30 | 0.0.0.31 | Small office / lab subnet
+/28 | 255.255.255.240 | 16 | 14 | 0.0.0.15 | Small VLAN / management
+/29 | 255.255.255.248 | 8 | 6 | 0.0.0.7 | Tiny subnet / DMZ
+/30 | 255.255.255.252 | 4 | 2 | 0.0.0.3 | Point-to-point router WAN link
+/32 | 255.255.255.255 | 1 | 1 (host route) | 0.0.0.0 | Single host / loopback match
+
+<!--EndFragment-->
+</body>
+</html>
+
+* Wildcard Mask: Inverse of a subnet mask (255.255.255.255 minus subnet mask). In ACLs and OSPF, 0 = bit must match, 1 = ignore / wildcard. Example: /26 (255.255.255.192) -> 0.0.0.63
+
+***
+Switches and Routers
+Network topologies
+MAC Address Tables
+Routing tables
+Default gateway
+Static vs dynamic routing
+Wireless routing
+***
+
+• Switches vs. Routers: Switches operate mainly at Layer 2 (forwarding frames within a LAN using MAC addresses). Routers operate at Layer 3 (forwarding packets between different networks/subnets using IP addresses).
+
+• Network Topologies:
+	• Star: All devices connect to a central switch/hub (easy to manage; central point is critical).
+	• Mesh (Full/Partial): Redundant links between nodes (high resilience, more cabling/cost).
+	• Bus / Ring / Hybrid: Shared line or closed loop; real networks usually combine star and mesh/tree designs.
+
+• MAC Address Table (CAM Table): Maps learned source MAC addresses to switch ports and VLANs so traffic goes only out the right port instead of flooding everywhere.
+
+• Routing Table: Lists known destination IP networks, prefix lengths/masks, next-hop IPs or exit interfaces, and route preference/metrics.
+
+• Default Gateway: The local router interface IP a host uses to send traffic destined outside its own subnet.
+
+• Static vs. Dynamic Routing:
+	• Static: Manually entered routes. Predictable and low overhead, but doesn't auto-adapt to outages and gets tedious on large networks.
+	• Dynamic: Routers exchange route updates automatically using protocols (RIPv2, OSPF, BGP). Adapts to link failures automatically, at the cost of CPU/bandwidth/protocol overhead.
+
+
+
+***
+VLANs
+Wireless networking terms
+SSID
+Access Point
+Channel
+WPA2
+DHCP
+***
+
+• VLANs (Virtual LANs): Logically split one physical switch into separate broadcast domains.
+	• Access Port: Carries traffic for a single VLAN (connects to PCs, printers, APs).
+	• Trunk Port: Carries traffic for multiple VLANs using 802.1Q tags (connects switches to switches or routers).
+• Wireless Terms:
+	• SSID: Service Set Identifier—the human-readable Wi-Fi network name.
+	• Access Point (AP): Bridges wireless clients onto a wired LAN.
+	• Channel: Specific radio frequency band/slice used to transmit Wi-Fi signals and reduce overlap.
+	• WPA2: Wi-Fi security standard (commonly WPA2-Personal with PSK/AES or WPA2-Enterprise with 802.[1]
+	• Wireless Routing: A home/SOHO wireless router combines an AP, a small switch, NAT, DHCP, and a Layer 3 router into one box.
+
+*** 
+
+Commands
+Function and appearance of ipconfig and ipconfig /all
+Function and appearance of ping
+Function and appearance of tracert
+Function and appearance of nslookup
+***
+
+• ipconfig: Shows basic IPv4 address, subnet mask, and default gateway per adapter.
+• ipconfig /all: Shows full details—hostname, DNS servers, DHCP lease info, and Physical Address (MAC).
+• ping <target>: Sends ICMP Echo Requests and measures round-trip time and packet loss.
+• tracert <target>: Sends packets with incrementing TTLs to show each router hop along the path to a destination.
+• nslookup <domain>: Queries DNS to resolve domain names to IP addresses (or check reverse/DNS records).
+
+***
+Protocols
+ICMP
+ARP
+DHCP
+HTTP
+RIPv2
+OSPF
+IGP vs EGP
+***
+
+• ICMP: Diagnostic/error messaging (used by ping and tracert to report reachability and expired TTLs).
+• ARP: Resolves a known IPv4 address to a MAC address on the local subnet via broadcast request/unicast reply.
+• DHCP: Automatically assigns an IP address, subnet mask, default gateway, and DNS servers to clients.
+• HTTP: Unencrypted application-layer web protocol (typically TCP port 80; HTTPS wraps it in TLS on TCP port 443).
+• RIPv2: Distance-vector IGP using hop count 5 hops Supports VLSM/CIDR and sends updates to multicast.
+• OSPF: Link-state IGP using cost (based on interface bandwidth) and Shortest Path First (SPF) to build a full topology map. Scales well with areas and supports VLSM.
+• IGP vs. EGP: IGP (Interior Gateway Protocol, e.g., RIPv2, OSPF, EIGRP) routes within a single Autonomous System (AS). EGP (Exterior Gateway Protocol, e.g., BGP) routes between different Autonomous Systems (like ISPs on the internet).
+
+***
+Security
+CIA foundations
+Firewall
+IDS vs IPS
+***
+
+• CIA Triad: Confidentiality (only authorized users read data), Integrity (data isn't altered/corrupted without detection), Availability (systems and data stay accessible when needed).
+
+• Firewall: Enforces traffic rules (allow/deny) between networks/zones based on IPs, ports, protocols, or application state.
+
+• IDS vs. IPS:
+	• IDS (Intrusion Detection System): Monitors and alerts on suspicious activity out-of-band/passively without blocking traffic itself.
+	• IPS (Intrusion Prevention System): Sits inline and actively drops or blocks malicious traffic in real time.
+
+
+***
+Packet Tracer 
+Connect PCs to switches
+Connect switches to routers
+Connect routers to routers
+Configure router interfaces (router port enabled, IP address, subnet mask)
+Configure PCs/host devices (IP address, subnet mask, default gateway)
+PDU vs ping
+Configure switch ports with VLANs (trunk vs access port, assign VLAN number)
+Configure wireless router and join to laptop
+***
+
+Cabling:• PC to Switch: Straight-through copper cable.
+• Switch to Router: Straight-through copper cable.
+• Router to Router: Serial cable (with clock rate on DCE) or Ethernet/crossover depending on port/auto-MDIX
+
+• PC / Host Setup: Set static IP Address, Subnet Mask, and Default Gateway (or choose DHCP in IP Configuration).
+• Ping: Ping sends live ICMP echo packets through simulation/real-time mode.
+• PDU (in Packet Tracer Simulation mode) lets you build a custom packet/PDU and step through encapsulation and hop-by-hop movement visually
+• Wireless Router + Laptop: Configure the wireless router's SSID, Channel, and WPA2-PSK security; on the laptop, swap the Ethernet module for a wireless adapter (like WPC300N in Packet Tracer) and connect using the matching SSID and passphrase.
+
+***
+Troubleshooting methodology and approaches
+
+1. Identify the problem: Gather symptoms, check what works vs. fails, and note recent changes.
+2. Establish a theory of probable cause: Start with the most common/likely cause (cable unplugged, wrong VLAN, bad gateway/DNS).
+3. Test the theory: Change or check one thing at a time (ipconfig, ping gateway, check show vlan brief/interface status).
+4. Establish a plan of action & implement: Apply the fix cleanly.
+5. Verify full functionality & document: Confirm end-to-end access and log what broke and how you fixed it.
